@@ -12,7 +12,7 @@ const CONFIG = {
     // Suara peringatan seatbelt (berulang selama seatbelt belum dipakai).
     // Tidak ada file suara di paket ini. Taruh file suara Anda di folder yang sama dengan
     // index.html dengan nama di bawah ini. Kosongkan ('') jika tidak ingin memakai suara.
-    seatbeltSound: 'speedometer_sound.mp3',
+    seatbeltSound: 'carseatbeltwarning.mp3',
     seatbeltVolume: 1,
 
     // true  = kedip merah dan suara hanya aktif kalau mesin hidup
